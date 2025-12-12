@@ -1,0 +1,20 @@
+# Core ML/AI frameworks
+torch>=2.0.0
+transformers>=4.40.0
+
+# FastAPI and web server
+fastapi>=0.104.0
+uvicorn>=0.24.0
+pydantic>=2.0.0
+
+# Image processing
+Pillow>=10.0.0
+
+# HTTP requests
+requests>=2.31.0
+
+# Optional: INT4 quantization support
+bitsandbytes>=0.41.0
+
+# OpenAI Python client (for examples)
+openai>=1.0.0
